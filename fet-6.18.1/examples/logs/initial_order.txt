@@ -1,0 +1,10 @@
+﻿This is the initial evaluation order of activities computed by FET. If the generation gets stuck after a certain number of activities, please check the activity corresponding to this number+1. You might find errors in your input.
+
+The initial order of activities (id-s):
+
+No: 1, Id: 21, Duration: 4, Teachers: yessine111, Subject: java, Activity tags: , Students: 3rd Year Engineering GI Mecanique group meca1
+No: 2, Id: 1, Duration: 3, Teachers: yessine111, Subject: java, Activity tags: , Students: 1st Yearrr License IT Info G1
+No: 3, Id: 15, Duration: 3, Teachers: yessine111, Subject: java, Activity tags: , Students: 1st Yearrr License IT Info g3
+No: 4, Id: 22, Duration: 3, Teachers: yessine111, Subject: java, Activity tags: , Students: 1st Yearrr License IT Info G1
+No: 5, Id: 20, Duration: 3, Teachers: ahmed, Subject: algo, Activity tags: , Students: 2nd Years Engineering IIT Info g4
+End - the order of activities (id-s)

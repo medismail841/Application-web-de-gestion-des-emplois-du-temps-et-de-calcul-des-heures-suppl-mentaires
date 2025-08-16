@@ -1,0 +1,10 @@
+﻿Soft conflicts of data1.fet
+Generated with FET 6.18.1 on 5/21/24 11:06 AM
+
+Number of broken soft constraints: 0
+Total soft conflicts: 0
+
+Soft conflicts list (in decreasing order):
+
+
+End of file.

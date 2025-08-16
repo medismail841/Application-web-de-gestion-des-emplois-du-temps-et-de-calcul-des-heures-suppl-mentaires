@@ -1,0 +1,6 @@
+This file contains the result (log) of last operation
+
+FET command line generation started on 5/21/24 11:06�AM
+
+Starting timetable generation...
+Generation successful
